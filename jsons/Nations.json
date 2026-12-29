@@ -2,29 +2,19 @@
   {
     "name": "Estonia",
     "leaderName": "Lennart Meri",
-    "adjective": ["Estonian"],
-    "startBias": ["Coast"],
-    "preferredVictoryType": "Scientific",
-
     "startIntroPart1": "Greetings! Welcome to Estonia!",
-    "startIntroPart2": "The Estonian nation stands ready to prosper. Strengthen the Baltic state and lead its people towards a glorious future!",
-
+    "startIntroPart2": "Lead your people towards a glorious future!",
     "declaringWar": "Estonia will defend its independence!",
-    "attacked": "You have underestimated the strength of our people!",
-    "defeated": "Estonia may lose a battle, but it will never lose its spirit!",
+    "attacked": "You have underestimated our people!",
+    "defeated": "Estonia may lose a battle, but never its spirit!",
     "introduction": "I am Lennart Meri. Welcome to Estonia!",
-    "neutralHello": "Greetings! It is a pleasure to meet you.",
+    "neutralHello": "Greetings!",
     "hateHello": "What do you want?",
-    "tradeRequest": "I propose a mutually beneficial trade agreement.",
-
+    "tradeRequest": "I propose a trade agreement.",
     "outerColor": [0, 114, 206],
     "innerColor": [255, 255, 255],
-
     "uniqueName": "Baltic Prosperity",
     "uniques": ["[+1 Science] from every [University]"],
-
-    "cities": ["Tallinn", "Tartu", "Narva", "Parnu", "Viljandi", "Rakvere", "Kuressaare", "Haapsalu", "Voru", "Valga", "Paide", "Johvi", "Rapla", "Kardla", "Polva", "Turi", "Keila", "Sillamae", "Otepaa", "Elva", "Kivioli", "Paldiski"],
-
-    "civilopediaText": [
-      {"text": "Эстония — балтийское государство на берегу Балтийского моря."},
-      {"text": "Леннарт Мери — президент Эстонии с 1992 по 2001 год."
+    "cities": ["Tallinn", "Tartu", "Narva", "Parnu", "Viljandi", "Rakvere", "Kuressaare", "Haapsalu", "Voru", "Valga"]
+  }
+]
